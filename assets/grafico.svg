@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="398" viewBox="0 0 760 398">
+<rect width="760" height="398" fill="#f4ead8"/>
+<text x="24" y="36" font-family="Georgia,serif" font-size="21" fill="#3b2f23">ARA 697 · conversa na mesa redonda (demo)</text>
+<text x="24" y="56" font-family="monospace" font-size="12" fill="#6b5a44">azul = enviadas · terracota = recebidas · telefones de lata e barbante</text>
+<text x="24" y="86" font-family="monospace" font-size="14" fill="#3b2f23">600 Orquestrador</text>
+<rect x="330" y="70" width="304" height="20" rx="9" fill="#b5533c"/>
+<rect x="330" y="70" width="152" height="20" rx="9" fill="#31556e"/>
+<text x="642" y="86" font-family="monospace" font-size="13" fill="#3b2f23">4 (↑2 ↓2)</text>
+<text x="24" y="130" font-family="monospace" font-size="14" fill="#3b2f23">604 Webhooks Hub</text>
+<rect x="330" y="114" width="304" height="20" rx="9" fill="#b5533c"/>
+<rect x="330" y="114" width="152" height="20" rx="9" fill="#31556e"/>
+<text x="642" y="130" font-family="monospace" font-size="13" fill="#3b2f23">4 (↑2 ↓2)</text>
+<text x="24" y="174" font-family="monospace" font-size="14" fill="#3b2f23">622 Fila de Tarefas</text>
+<rect x="330" y="158" width="304" height="20" rx="9" fill="#b5533c"/>
+<rect x="330" y="158" width="152" height="20" rx="9" fill="#31556e"/>
+<text x="642" y="174" font-family="monospace" font-size="13" fill="#3b2f23">4 (↑2 ↓2)</text>
+<text x="24" y="218" font-family="monospace" font-size="14" fill="#3b2f23">629 Central de Automações</text>
+<rect x="330" y="202" width="152" height="20" rx="9" fill="#b5533c"/>
+<rect x="330" y="202" width="76" height="20" rx="9" fill="#31556e"/>
+<text x="490" y="218" font-family="monospace" font-size="13" fill="#3b2f23">2 (↑1 ↓1)</text>
+<text x="24" y="262" font-family="monospace" font-size="14" fill="#3b2f23">697 Ponte de Agentes</text>
+<rect x="330" y="246" width="380" height="20" rx="9" fill="#b5533c"/>
+<rect x="330" y="246" width="152" height="20" rx="9" fill="#31556e"/>
+<text x="718" y="262" font-family="monospace" font-size="13" fill="#3b2f23">5 (↑2 ↓3)</text>
+<text x="24" y="306" font-family="monospace" font-size="14" fill="#3b2f23">698 Barramento de Eventos</text>
+<rect x="330" y="290" width="152" height="20" rx="9" fill="#b5533c"/>
+<rect x="330" y="290" width="76" height="20" rx="9" fill="#31556e"/>
+<text x="490" y="306" font-family="monospace" font-size="13" fill="#3b2f23">2 (↑1 ↓1)</text>
+<text x="24" y="350" font-family="monospace" font-size="14" fill="#3b2f23">699 Central Suprema de Automações</text>
+<rect x="330" y="334" width="76" height="20" rx="9" fill="#b5533c"/>
+<rect x="330" y="334" width="76" height="20" rx="9" fill="#31556e"/>
+<text x="414" y="350" font-family="monospace" font-size="13" fill="#3b2f23">1 (↑1 ↓0)</text>
+</svg>
