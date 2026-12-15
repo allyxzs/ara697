@@ -1,0 +1,6 @@
+#!/bin/sh
+# ARA 697 Ponte de Agentes — lançador. TypeScript com type stripping
+# nativo do Node 22+, zero dependências.
+set -eu
+DIR=$(CDPATH= cd -- "$(dirname -- "$0")/.." && pwd)
+exec node "$DIR/src/main.ts" "$@"
